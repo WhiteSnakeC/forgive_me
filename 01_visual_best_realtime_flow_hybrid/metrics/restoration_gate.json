@@ -1,0 +1,17 @@
+{
+  "summary": "ImageGeneration/runs/flow_peak_blend_full_seed20260502/bg4_peak2_peak_line_q0p975_r0_alpha1p2/summary.json",
+  "thresholds": {
+    "max_complex_mse": 0.0065,
+    "max_time_nrmse": 0.95,
+    "min_peak_ratio": 0.45,
+    "min_line_peak_ratio": 0.45
+  },
+  "metrics": {
+    "pred_complex_mse": 0.0034536219365498447,
+    "pred_time_nrmse": 0.7277404843282854,
+    "pred_peak_mag_ratio": 0.8482097344399269,
+    "pred_line_peak_mag_ratio": 0.849628141308378
+  },
+  "ok": true,
+  "failures": []
+}

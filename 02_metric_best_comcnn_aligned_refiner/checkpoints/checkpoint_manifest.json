@@ -1,0 +1,11 @@
+{
+  "physical_weight_file": "02_metric_best_comcnn_aligned_refiner/checkpoints/metric_best_comcnn_aligned_refiner_weights.pt",
+  "bundle_contains": [
+    "background_flow",
+    "peak_flow",
+    "residual_anchor",
+    "line_gate_detector",
+    "refiner"
+  ],
+  "extract_for_runnable_paths": "runtime_helpers/extract_weight_bundles.py"
+}

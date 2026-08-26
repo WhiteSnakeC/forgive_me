@@ -1,0 +1,41 @@
+{
+  "benchmark_scope": "model",
+  "cache": "ImageGeneration/cache/test_recorded",
+  "data_root": null,
+  "recorded_names": false,
+  "sample_index": 0,
+  "background_checkpoint": "ImageGeneration/runs/flow_qr_b32_seed20260502_nfe2_e12/best.pt",
+  "background_anchor_checkpoint": "ImageGeneration/runs/residual_weighted_b16_e5/best.pt",
+  "peak_checkpoint": "ImageGeneration/runs/flow_qr_interf_b32_seed20260502_nfe2_e12/best.pt",
+  "peak_anchor_checkpoint": null,
+  "background_nfe": 4,
+  "peak_nfe": 2,
+  "gate_mode": "line",
+  "gate_source": "peak",
+  "freq_quantile": 0.975,
+  "pixel_quantile": 0.995,
+  "freq_radius": 0,
+  "blend_alpha": 1.2,
+  "transform_backend": "torch",
+  "input_scale": null,
+  "cuda_name": "NVIDIA GeForce RTX 5090",
+  "stft_params": {
+    "fs": 51200000.0,
+    "nperseg": 256,
+    "noverlap": 248,
+    "nfft": 512,
+    "return_onesided": false
+  },
+  "latency": {
+    "latency_ms_mean": 12.30438990611583,
+    "latency_ms_p50": 12.160767102614045,
+    "latency_ms_p95": 13.066749135032296,
+    "latency_ms_p99": 14.3279789108783,
+    "latency_ms_min": 11.812889948487282,
+    "latency_ms_max": 17.195213120430708,
+    "warmup": 100,
+    "iters": 1000,
+    "batch_size": 1,
+    "device": "cuda"
+  }
+}

@@ -1,0 +1,40 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# Model checkpoints
+*.pth
+*.pt
+*.ckpt
+
+# Large data
+*.npy
+*.npz
+*.mat
+
+# 
+*.zip
+*.tar.gz
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+
+# Conda / virtual env
+.env
+venv/
+env/
+
+# OS
+.DS_Store
+Thumbs.db

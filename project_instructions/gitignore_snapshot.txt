@@ -1,0 +1,8 @@
+# Large local artifacts restored from RectD20260429.zip.
+RectD20260429.zip
+ImageGeneration/Data/
+ImageGeneration/cache/
+ImageGeneration/runs/
+.venv_rectflow5090/
+__pycache__/
+*.py[cod]

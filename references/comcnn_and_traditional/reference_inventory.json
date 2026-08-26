@@ -1,0 +1,36 @@
+{
+  "ComCNN_20260423.mat": {
+    "comgru": {
+      "shape": [
+        100,
+        1024
+      ],
+      "dtype": "complex128"
+    },
+    "interf": {
+      "shape": [
+        100,
+        1024
+      ],
+      "dtype": "complex128"
+    }
+  },
+  "TGRS_former_20260506.mat": {
+    "interf": {
+      "shape": [
+        101,
+        1024
+      ],
+      "dtype": "complex128"
+    },
+    "recon": {
+      "shape": [
+        101,
+        1024
+      ],
+      "dtype": "complex128"
+    }
+  },
+  "sinr_reference": "calculate_sinr_simu.m uses 10*log10(sum(raw.^2)/sum((recon-raw).^2)); zuhui_20260409.m applies it to abs(range FFT).",
+  "comparison_scope": "ComCNN_20260423.mat has 100 reconstructed samples and no truth field; current Test rawdata first100 is used as label for one-to-one metric comparison."
+}

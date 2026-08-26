@@ -1,0 +1,10 @@
+{
+  "physical_weight_file": "01_visual_best_realtime_flow_hybrid/checkpoints/visual_best_realtime_flow_hybrid_weights.pt",
+  "bundle_contains": [
+    "background_flow",
+    "peak_flow",
+    "residual_anchor",
+    "line_gate_detector"
+  ],
+  "extract_for_runnable_paths": "runtime_helpers/extract_weight_bundles.py"
+}

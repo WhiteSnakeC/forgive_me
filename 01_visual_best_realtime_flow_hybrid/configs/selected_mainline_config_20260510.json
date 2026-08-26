@@ -1,0 +1,47 @@
+{
+  "selected_at": "2026-05-10",
+  "decision": "use_stable_line_gate_continuity_floor",
+  "rejected_as_default": [
+    "strong_rule_cfg",
+    "projected_cfg_blend",
+    "hysteresis_gate",
+    "adaptive_floor",
+    "frequency_prior_nms_outside_attenuation",
+    "positive_cfg_aux_head"
+  ],
+  "reason": "Visual review favored the stable line-gate continuity-floor output; stronger rule/guidance variants either increased artifacts/noise or lost lines despite some metric gains.",
+  "checkpoints": {
+    "background_flow": "ImageGeneration/runs/flow_qr_b32_seed20260502_nfe2_e12/best.pt",
+    "background_anchor": "ImageGeneration/runs/residual_weighted_b16_e5/best.pt",
+    "peak_flow": "ImageGeneration/runs/flow_qr_interf_b32_seed20260502_nfe2_e12/best.pt",
+    "line_gate_detector": "ImageGeneration/runs/line_gate_detector_b8_seed20260510_e8/best.pt"
+  },
+  "inference": {
+    "background_nfe": 4,
+    "peak_nfe": 2,
+    "blend_mode": "linear",
+    "blend_alpha": 1.25,
+    "line_gate_temperature": 1.0,
+    "line_gate_threshold": null,
+    "line_continuity_floor_ratio": 0.5,
+    "line_continuity_floor_quantile": 0.75,
+    "line_continuity_floor_source": "pred"
+  },
+  "disabled": {
+    "line_prior_min_bin": null,
+    "line_prior_max_bin": null,
+    "line_prior_nms_topk": 0,
+    "line_prior_nms_radius": 0,
+    "line_prior_nms_boost": 0.0,
+    "line_prior_outside_scale": 1.0,
+    "line_gate_hysteresis": false,
+    "adaptive_floor": false,
+    "projected_blend": false,
+    "auxiliary_head": false
+  },
+  "visual_reference": {
+    "directory": "validation_figures_20260510/01_final_line_gate_continuity_floor_hard10/figures",
+    "sample_indices": [63, 234, 260, 353, 392, 594, 638, 841, 951, 984]
+  },
+  "reproduce_command": "CUDA_VISIBLE_DEVICES=1 PYTHONPATH=. python scripts/eval_flow_peak_blend.py --cache ImageGeneration/cache/test_recorded --background-checkpoint ImageGeneration/runs/flow_qr_b32_seed20260502_nfe2_e12/best.pt --background-anchor-checkpoint ImageGeneration/runs/residual_weighted_b16_e5/best.pt --peak-checkpoint ImageGeneration/runs/flow_qr_interf_b32_seed20260502_nfe2_e12/best.pt --line-gate-checkpoint ImageGeneration/runs/line_gate_detector_b8_seed20260510_e8/best.pt --device cuda --background-nfe 4 --peak-nfe 2 --blend-alpha 1.25 --line-gate-temperature 1.0 --line-continuity-floor-ratio 0.5 --line-continuity-floor-quantile 0.75 --line-continuity-floor-source pred"
+}
